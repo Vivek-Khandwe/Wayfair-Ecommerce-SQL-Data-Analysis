@@ -1,0 +1,27 @@
+Questions solve
+
+Normal Questions (1–6)
+1. Count total customers.
+2. Count total orders.
+3. Count distinct order statuses.
+4. Count distinct product categories.
+5. Find the number of orders by status.
+6. Find the top 10 most expensive products.
+
+Intermediate Questions (7–12)
+7. Calculate total revenue.
+8. Calculate Average Order Value (AOV).
+9. Find orders by status.
+10. Calculate revenue by payment method.
+11. Find the top 5 best-selling products.
+12. Calculate revenue by product category.
+
+Advanced Questions (13–20)
+13. Monthly revenue analysis.
+14. Calculate revenue by state.
+15. Find repeat customers.
+16. Find the top 10 customers by number of orders.
+17. Find orders by payment method.
+18. Find monthly order trends.
+19. Find the top 10 customers by total spending.
+20. Find the top 10 most profitable products.
